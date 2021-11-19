@@ -31,4 +31,4 @@ This project is to build an underwater sensor that operates for a year on maximu
 
 Every hour, the underwater sensor will wake up, do all measurements, write the data to an sd card, and go to sleep. 
 
-This project is based on a project called the [Cave Pearl Project](https://thecavepearlproject.org/):
+This project is based on a project called the [Cave Pearl Project](https://thecavepearlproject.org/).
